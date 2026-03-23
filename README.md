@@ -1,7 +1,4 @@
-Perfecto 👍
-Aquí tienes un README.md claro, usable y bien explicado, listo para pegarlo en tu repo. Está pensado para que cualquier dev lo entienda, incluso si nunca ha tocado esteganografía.
 
-⸻
 
 
 # 📘 Steg-Book — Esteganografía con Password en Node.js
